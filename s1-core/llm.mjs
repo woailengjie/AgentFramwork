@@ -34,7 +34,7 @@ function loadEnv() {
 
 loadEnv();
 
-export const API_KEY = process.env.LLM_API_KEY ?? 'sk-1b32deb54fd4444a8ac85427dd7f3884';
+export const API_KEY = process.env.LLM_API_KEY || '';
 export const BASE_URL = (process.env.LLM_BASE_URL ?? 'https://api.deepseek.com').replace(/\/+$/, '');
 export const MODEL = process.env.LLM_MODEL ?? 'deepseek-flash';
 export const MOCK = !API_KEY;
